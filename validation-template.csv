@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 records should load successfully,24 records loaded successfully,PASS,Python terminal screenshot
+T02,Missing or empty input,Program should report missing input clearly,ERROR message displayed correctly,PASS,Python terminal output
+T03,Constraint violation (negative value),Program should detect negative sensor values,ERROR: Negative sensor value detected,PASS,Python terminal output
